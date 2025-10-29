@@ -1,0 +1,4 @@
+python gen_flashcard.py --input Wedding_Timeline_Detailed_2025_2026.xlsx --columns "Công việc,Ngày bắt đầu,Deadline,Phụ trách,Trạng thái" --font-path "/path/to/NotoSans-Regular.ttf" --output Wedding_Task_Cards_A8.pdf
+
+
+python gen_flashcard.py --input input/plan.xlsx --columns "Công việc,Ngày bắt đầu,Deadline,Phụ trách,Trạng thái" --output output/Wedding_Task_Cards_A8.pdf
